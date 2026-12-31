@@ -1,5 +1,4 @@
-HAPPY NEW YEAR 2027 — FOR LAILA
-
+HAPPY NEW YEAR 2027 —
 Files:
 - index.html: complete single-page celebration website. No external images, fonts, audio files, or libraries required.
 
